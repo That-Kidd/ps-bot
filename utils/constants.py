@@ -303,7 +303,7 @@ PD2_TITLEID = frozenset([
     "CUSA50541"
 ])
 SW4_E_TITLEID = frozenset(["CUSA03858", "CUSA03984", "CUSA02898"])
-INJUSTICE_TITLEID = frozenset(["CUSA00051", "CUSA00051"])
+INJUSTICE_TITLEID = frozenset(["CUSA00051", "CUSA00079"])
 
 def verify_titleids() -> None:
     from utils.orbis import check_titleid
