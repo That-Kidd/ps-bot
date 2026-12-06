@@ -757,6 +757,11 @@ embwlcom3.set_footer(
     text="Hosted by That_Kidd | Help from Owwlz",
     icon_url="https://cdn.discordapp.com/attachments/1381758125517836288/1385727626097852416/pfp.png?ex=68571eeb&is=6855cd6b&hm=0736f514d6895836a4d46641992ac9520ecc5a4d2660743741695ee1077cc448&"
 )
+embwlcom4 = discord.Embed(
+        color=7475128,
+        title="Keystone Collection ⚠️",
+        description="PS Bot collects a copy of your keystone from every save uploaded to the bot. To find out more check out the repo https://github.com/That-Kidd/ps-keystones",
+)
 embzip1 = discord.Embed(
     title="Upload folder",
     description="Please attach one or more ZIP files each containing a sufficient folder to produce a valid savefile.",
